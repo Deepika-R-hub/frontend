@@ -12,7 +12,7 @@ function Delete() {
 
   const handleDelete = async () => {
     try {
-      const resp = await axios.delete(`http://localhost:3000/artworks/${art.id}`);
+      const resp = await axios.delete(`https://backend-p9vb.onrender.com/artworks/${art.id}`);
       setMsg(resp.data.msg);
     } catch (e) {
       setMsg(e.message);

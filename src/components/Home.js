@@ -7,7 +7,7 @@ function Home() {
 
   const handleGet = async () => {
     try {
-      const resp = await axios.get("http://localhost:3000/artworks");
+      const resp = await axios.get("https://backend-p9vb.onrender.com/artworks");
       console.log(resp.data);
       setData(resp.data);
       setMsg(resp.data.msg);

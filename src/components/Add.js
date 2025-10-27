@@ -12,7 +12,7 @@ function Add() {
 
   const handlePost = async () => {
     try {
-      const resp = await axios.post("http://localhost:3000/artworks", art);
+      const resp = await axios.post("https://backend-p9vb.onrender.com/artworks", art);
       setMsg(resp.data.msg);
     } catch (e) {
       setMsg(e.message);
